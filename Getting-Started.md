@@ -23,7 +23,7 @@ require.config({
         bezier: 'https://lucefer.github.io/bezier/dist/bezier-animation'
     }
 })
-// 加载 Mock
+// 加载 bezier
 require(['bezier'], function(bezier){
     // 使用 bezier
     var animation = new bezier(

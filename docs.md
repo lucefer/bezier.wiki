@@ -44,7 +44,7 @@ bezier.js的使用场景分为两部分。
             });
             animation.play();
 ```
-[demo](https://lucefer.github.io/bezier/e1.html)
+[demo](https://lucefer.github.io/bezier/examples/e1.html)
 #### play()
 开始动画
 ```
